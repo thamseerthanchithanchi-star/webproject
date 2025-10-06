@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>My Simple Website</title>
+    <link rel="stylesheet" href="ONLYPRIJECT.CSS" />
+</head>
+<body>
+
+    <header>
+        <div classs="logo">
+        <img src="https://thvnext.bing.com/th/id/OIP.X6pmgDCzjya6yVWWbHEwewHaGV?w=190&h=180&c=7&r=0&o=7&cb=ucfimgc2&dpr=1.3&pid=1.7&rm=3" width="120">
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#" onclick="showSection('home')">home</a></li>
+                <li><a href="#" onclick="showSection('about')">About</a></li>
+                <li><a href="#" onclick="showSection('service')">Service</a></li>
+                <li><a href="#" onclick="showSection('contact')">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="page">
+            <h1>Welcome to My Website</h1>
+            <p>This is the home page. Explore our content!</p>
+            <img src="https://thvnext.bing.com/th/id/OIP.60qIfLIoNay8BUUlId2CkwHaE0?w=258&h=180&c=7&r=0&o=5&cb=ucfimgc2&dpr=1.3&pid=1.7" alt="About Image" alt="Home Image" />
+        </section>
+
+        <section id="about" class="page" style="display: none;">
+            <h1>About Us</h1>
+            <p>We are a company dedicated to providing web development services using modern technologies like HTML, CSS, and JavaScript.</p>
+            <img src="https://thvnext.bing.com/th/id/OIP.tYLxcw6tMbkoym3izJOzagHaEK?w=334&h=180&c=7&r=0&o=7&cb=ucfimgc2&dpr=1.3&pid=1.7&rm=3" alt="Service Image" />
+        </section>
+
+        <section id="service" class="page" style="display: none;">
+            <h1>Our Services</h1>
+            <p>We offer web design, development, and SEO optimization services tailored to meet your needs.</p>
+            <img src="https://thvnext.bing.com/th/id/OIP.wICgIyPW4GQyYfK-DVTG3QHaEP?w=292&h=180&c=7&r=0&o=7&cb=ucfimgc2&dpr=1.3&pid=1.7&rm=3" />
+        </section>
+
+        <section id="contact" class="page" style="display: none;">
+            <h1>Contact Us</h1>
+            <p>Feel free to reach out via email or phone. We're here to help you grow your business!</p>
+            <p>Email: thamseer@example.com</p>
+        <p>Phone: +91 98765 43210</p>
+        <p>Address: Mangalore Karnataka, India</p>
+
+        <form>
+            <label>Name:</label><br>
+            <input type="text"><br><br>
+
+            <label>Email:</label><br>
+            <input type="email"><br><br>
+            
+            <label>Message:</label><br>
+            <textarea rows="4" cols="30"></textarea><br><br>
+            <button type="submit">Send</button>
+        </form>
+
+        </section>
+    </main>
+
+    <script>
+        function showSection(sectionId) {
+            const sections = document.querySelectorAll('.page');
+            sections.forEach(sec => sec.style.display = 'none');
+            document.getElementById(sectionId).style.display = 'block';
+        }
+    </script>
+
+</body>
+</html>
